@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_tea_openapi",
+  "package": "alibabacloud-tea-openapi",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_tea_openapi للغة APL",
+  "description": "مكتبة alibabacloud_tea_openapi للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_tea_openapi.",
+  "entry": "alibabacloud_tea_openapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-tea-openapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_tea_openapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_tea_openapi"
+}
