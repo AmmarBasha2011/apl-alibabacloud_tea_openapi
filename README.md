@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة alibabacloud_tea_openapi للغة APL
 
 مكتبة alibabacloud_tea_openapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_tea_openapi`.
